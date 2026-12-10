@@ -44,6 +44,12 @@ function zip(out, cwd, entries) {
     execFileSync("zip", ["-r", "-q", out, ...entries], { cwd });
   }
 }
+// extension/ in the repository: the same built files, committed, so people who download or
+// clone the repo can "Load unpacked" it straight away without Node or a build.
+const repoCopy = join(root, "extension");
+rmSync(repoCopy, { recursive: true, force: true });
+cpSync(ext, repoCopy, { recursive: true });
+
 zip(webstore, ext, readdirSync(ext));
 zip(testers, stage, ["stylelayer", "HOW-TO-TEST.md"]);
 rmSync(stage, { recursive: true, force: true });

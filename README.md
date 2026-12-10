@@ -2,7 +2,18 @@
 
 StyleLayer is a Chrome extension (Manifest V3) that restyles websites to fit you. You describe what you want in the side panel ("make this calmer and easier to read", "dark mode but keep the photos"). Claude plans the change, the extension checks it, and the plan is applied as injected CSS and reversible class changes. StyleLayer never edits the site's source code. Your preferences are saved per site, per page or globally, and are re-applied whenever you come back.
 
-> **Status: working prototype (v0.2.0).**
+## Try it now (no setup)
+
+1. Click the green **Code** button above → **Download ZIP**, and unzip it. (Or `git clone https://github.com/rumana-aafrin/stylelayer.git`.)
+2. In Chrome, open `chrome://extensions` and turn on **Developer mode** (top right).
+3. Click **Load unpacked** and choose the **`extension`** folder inside the download. It's ready to run: no Node, no build.
+4. Pin StyleLayer from the puzzle-piece menu, open any article and press **Alt+L**.
+
+Presets, accessibility aids, focus mode, the element picker and undo all work straight away. [TESTERS.md](TESTERS.md) lists what to try. Found a site it breaks? [Open an issue](https://github.com/rumana-aafrin/stylelayer/issues/new).
+
+> Choose the `extension` folder, not the top folder. The top folder is the source code, and Chrome will say the manifest is missing.
+
+> **Status: working prototype (v0.3.0).**
 >
 > - The extension, the presets and the accessibility tools all run with no AI. So do focus mode, the element picker, persistence and history.
 > - Automated tests cover them.

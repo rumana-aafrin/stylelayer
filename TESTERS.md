@@ -6,7 +6,7 @@ Thanks for testing it. It's an early prototype. Things will break, and that's ex
 
 ## 1. Install (2 minutes)
 
-1. Unzip `stylelayer-0.3.0.zip`. You'll get a folder called `stylelayer`.
+1. Unzip `stylelayer-0.3.0.zip` from the Releases page. You'll get a folder called `stylelayer`. (Downloaded the whole repository instead? Use its `extension` folder.)
 2. Open Chrome and go to `chrome://extensions`.
 3. Turn on **Developer mode** (top right).
 4. Click **Load unpacked** and select the **`stylelayer`** folder: the one that contains `manifest.json`.
