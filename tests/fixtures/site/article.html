@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fixture Article</title>
+  <style>
+    body { font: 16px/1.4 Georgia, serif; margin: 0; background: #ffffff; color: #222; }
+    header.site-header { background: #f0f0f0; padding: 12px; }
+    nav.main-nav a { margin-right: 12px; }
+    main { display: flex; gap: 24px; padding: 16px; }
+    article.story { flex: 1; }
+    aside.sidebar { width: 220px; background: #fafafa; }
+    .ad-slot { width: 300px; height: 250px; background: #ffd; border: 1px solid #cc0; }
+    .newsletter-popup { position: fixed; inset: 10% 10%; z-index: 50; background: rgba(0,0,0,.8); color: #fff; }
+    .faint { color: #bbbbbb; }
+    .promo-banner { background: #fde; padding: 20px; }
+    .card { border: 1px solid #ddd; padding: 8px; }
+    footer.site-footer { padding: 12px; border-top: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <header class="site-header"><nav class="main-nav"><a href="/article.html">Home</a><a href="/page2.html" id="to-page2">Page two</a><a href="/spa.html">App</a></nav></header>
+  <div class="promo-banner" id="promo">Big summer sale! Contact sales@example.com</div>
+  <main>
+    <article class="story">
+      <h1>Fixture headline</h1>
+      <p class="lead">This is a paragraph of readable text used by StyleLayer's end-to-end tests.</p>
+      <p class="faint" id="faint">This text has poor contrast against the background.</p>
+      <div class="card">Card one</div><div class="card">Card two</div><div class="card">Card three</div>
+      <button class="cta" id="cta">Buy now</button>
+      <form id="search"><label for="q">Search</label><input id="q" name="q" value="secret-value-123" /><button type="submit">Go</button></form>
+    </article>
+    <aside class="sidebar"><div class="ad-slot" id="ad">Advertisement</div><p>Related links</p></aside>
+  </main>
+  <div class="newsletter-popup" id="popup">Subscribe to our newsletter!</div>
+  <footer class="site-footer">Footer</footer>
+</body>
+</html>

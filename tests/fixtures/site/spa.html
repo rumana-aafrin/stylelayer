@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8" /><title>Fixture SPA</title>
+<style>body { background: #fff; color: #222; } .faint { color: #c8c8c8; }</style></head>
+<body>
+  <nav><a href="/spa.html" data-route="/spa.html">Home</a> <a href="/spa/settings" data-route="/spa/settings" id="to-settings">Settings</a></nav>
+  <main id="view"><h1>SPA home</h1></main>
+  <button id="add">Load more</button>
+  <script>
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest("a[data-route]");
+      if (!a) return;
+      e.preventDefault();
+      history.pushState({}, "", a.dataset.route);
+      document.getElementById("view").innerHTML = a.dataset.route.endsWith("settings") ? "<h1>Settings view</h1>" : "<h1>SPA home</h1>";
+    });
+    document.getElementById("add").addEventListener("click", () => {
+      const p = document.createElement("p");
+      p.className = "faint";
+      p.id = "dynamic-" + document.querySelectorAll(".faint").length;
+      p.textContent = "Lazily loaded low-contrast text";
+      document.getElementById("view").appendChild(p);
+    });
+  </script>
+</body>
+</html>

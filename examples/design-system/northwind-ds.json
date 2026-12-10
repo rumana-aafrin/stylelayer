@@ -1,0 +1,63 @@
+{
+  "name": "Northwind Example DS",
+  "version": "0.1.0",
+  "stylesheets": ["http://localhost:8788/northwind.css"],
+  "themes": [
+    {
+      "name": "light",
+      "tokens": {
+        "--nw-brand": "#3b5bdb",
+        "--nw-brand-ink": "#ffffff",
+        "--nw-surface": "#ffffff",
+        "--nw-surface-2": "#f4f5f7",
+        "--nw-ink": "#1c1e21",
+        "--nw-ink-2": "#4a4f57",
+        "--nw-border": "#d9dce1",
+        "--nw-radius": "10px",
+        "--nw-font": "Inter, system-ui, sans-serif"
+      }
+    },
+    {
+      "name": "dark",
+      "tokens": {
+        "--nw-brand": "#91a7ff",
+        "--nw-brand-ink": "#0b1020",
+        "--nw-surface": "#15171c",
+        "--nw-surface-2": "#1e2128",
+        "--nw-ink": "#eceef2",
+        "--nw-ink-2": "#aab0bb",
+        "--nw-border": "#30343d",
+        "--nw-radius": "10px",
+        "--nw-font": "Inter, system-ui, sans-serif"
+      }
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "description": "Triggers an action. Use for <button> elements and links styled as buttons.",
+      "classes": { "base": ["nw-button"], "variants": { "primary": ["nw-button--primary"], "secondary": ["nw-button--secondary"] } },
+      "guidelines": "One primary button per view. Never apply to plain text links inside paragraphs."
+    },
+    {
+      "name": "Card",
+      "description": "A bordered surface that groups related content (teasers, product tiles, article previews).",
+      "classes": { "base": ["nw-card"], "variants": {} }
+    },
+    {
+      "name": "TextField",
+      "description": "Single-line text input. Applies to <input type=text|search|email> only.",
+      "classes": { "base": ["nw-textfield"], "variants": {} }
+    },
+    {
+      "name": "Heading",
+      "description": "Page and section headings.",
+      "classes": { "base": ["nw-heading"], "variants": { "display": ["nw-heading--display"] } }
+    },
+    {
+      "name": "Navbar",
+      "description": "The site's primary navigation bar.",
+      "classes": { "base": ["nw-navbar"], "variants": {} }
+    }
+  ]
+}

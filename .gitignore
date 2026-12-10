@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+dist-e2e
+test-results
+playwright-report
+server/.data
+release
+
+# Generated from Brad Frost Web's Eddie packages, which declare no license: regenerate with npm run eddie:manifest
+examples/design-system/eddie-ds.json

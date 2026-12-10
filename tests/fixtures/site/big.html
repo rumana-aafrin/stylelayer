@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8" /><title>Big page</title><style>body{background:#fff;color:#222}.item{color:#bbb}</style></head>
+<body><main id="list"></main>
+<script>
+  const list = document.getElementById("list");
+  for (let i = 0; i < 3000; i++) { const d = document.createElement("div"); d.className = "item row-" + (i % 7); d.textContent = "Row " + i; list.appendChild(d); }
+</script></body></html>

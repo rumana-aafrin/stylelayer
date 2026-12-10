@@ -1,0 +1,22 @@
+/* Northwind Example DS: a tiny, self-contained design system used to try "Rebuild with design system". */
+.nw-button {
+  display: inline-flex; align-items: center; gap: .4em;
+  font: 600 15px/1 var(--nw-font); padding: .7em 1.1em;
+  border-radius: var(--nw-radius); border: 1px solid var(--nw-border);
+  background: var(--nw-surface); color: var(--nw-ink); cursor: pointer; text-decoration: none;
+}
+.nw-button--primary { background: var(--nw-brand); border-color: var(--nw-brand); color: var(--nw-brand-ink); }
+.nw-button--secondary { background: var(--nw-surface-2); }
+.nw-button:focus-visible { outline: 3px solid var(--nw-brand); outline-offset: 2px; }
+.nw-card {
+  background: var(--nw-surface); color: var(--nw-ink);
+  border: 1px solid var(--nw-border); border-radius: var(--nw-radius);
+  padding: 20px; box-shadow: 0 1px 2px rgb(0 0 0 / .06);
+}
+.nw-textfield {
+  font: 15px/1.4 var(--nw-font); padding: .6em .8em; color: var(--nw-ink);
+  background: var(--nw-surface); border: 1px solid var(--nw-border); border-radius: calc(var(--nw-radius) - 4px);
+}
+.nw-heading { font-family: var(--nw-font); color: var(--nw-ink); letter-spacing: -.01em; }
+.nw-heading--display { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; }
+.nw-navbar { display: flex; gap: 16px; align-items: center; padding: 12px 20px; background: var(--nw-surface-2); border-bottom: 1px solid var(--nw-border); }

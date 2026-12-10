@@ -1,0 +1,13 @@
+{
+  "name": "Fixture DS",
+  "version": "1.0.0",
+  "stylesheets": ["http://localhost:__PORT__/ds.css"],
+  "themes": [
+    { "name": "light", "tokens": { "--ds-brand": "#0a7d4f", "--ds-surface": "#ffffff" } },
+    { "name": "dark", "tokens": { "--ds-brand": "#5ee0a6", "--ds-surface": "#10201a" } }
+  ],
+  "components": [
+    { "name": "Button", "description": "Primary actions", "classes": { "base": ["ds-button"], "variants": { "primary": ["ds-button--primary"] } } },
+    { "name": "Card", "description": "Content container", "classes": { "base": ["ds-card"] } }
+  ]
+}

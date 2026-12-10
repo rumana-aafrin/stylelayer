@@ -1,0 +1,45 @@
+{
+  "name": "stylelayer-extension",
+  "private": true,
+  "version": "0.3.0",
+  "type": "module",
+  "description": "StyleLayer: AI hyper-personalisation for any website (Chrome MV3 side panel extension + secure Claude backend).",
+  "scripts": {
+    "build": "npm run build:app && npm run build:content",
+    "build:app": "vite build",
+    "build:content": "vite build --config vite.content.config.ts",
+    "watch": "vite build --watch",
+    "watch:content": "vite build --config vite.content.config.ts --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p server/tsconfig.json",
+    "server": "tsx server/index.ts",
+    "test": "vitest run",
+    "test:e2e": "npm run build:e2e && playwright test",
+    "build:e2e": "node scripts/build-e2e.mjs",
+    "example:ds": "node scripts/serve-example-ds.mjs",
+    "live-check": "node scripts/live-check.mjs",
+    "eddie:manifest": "node scripts/build-eddie-manifest.mjs",
+    "icons": "node scripts/build-icons.mjs",
+    "package": "npm run build && node scripts/package.mjs",
+    "store:screenshots": "npm run build:e2e && playwright test -c playwright.store.config.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/chrome": "^0.3.10",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^4.1.12"
+  }
+}

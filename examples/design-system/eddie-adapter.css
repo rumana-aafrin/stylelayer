@@ -1,0 +1,26 @@
+/*
+ * StyleLayer adapter for Eddie. NOT part of Eddie.
+ *
+ * Eddie's own core/css/base.css turns <body> into a flex column, which breaks most
+ * websites' layouts, so StyleLayer doesn't load it. This file applies only the parts of
+ * base.css that are safe on any site, using the same Eddie theme tokens: body type,
+ * text and background colour, and link colours.
+ */
+body {
+  font-family: var(--ed-theme-typography-body-default-font-family);
+  font-weight: var(--ed-theme-typography-body-default-font-weight);
+  font-size: var(--ed-theme-typography-body-default-font-size);
+  line-height: var(--ed-theme-typography-body-default-line-height);
+  letter-spacing: var(--ed-theme-typography-body-default-letter-spacing);
+  color: var(--ed-theme-color-content-default);
+  background-color: var(--ed-theme-color-background-default);
+}
+
+a {
+  color: var(--ed-theme-link-color-content-default);
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--ed-theme-link-color-content-hover);
+}
